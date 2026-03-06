@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "688253809641",
+    "project_id": "silentbuddy-app",
+    "storage_bucket": "silentbuddy-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:688253809641:android:650984cfac142da8145178",
+        "android_client_info": {
+          "package_name": "com.example.silentbuddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKDXbyUgOsN3PGKZBwtxPPwJMLslZJ9Kc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
